@@ -18,6 +18,23 @@
   },
   {
     "Trustee": "MS Firm",
+    "Sale_date": "10/15/2026",
+    "Sale_time": "9:00 AM",
+    "CaseNo": "",
+    "case_number": "",
+    "FileNo": "235368.101526.472417 FC",
+    "PropAddress": "",
+    "PropCity": "",
+    "PropZip": "",
+    "County": "Jefferson County",
+    "OpeningBid": "NA*",
+    "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": "",
+    "continued_date": "01/07/2027"
+  },
+  {
+    "Trustee": "MS Firm",
     "Sale_date": "12/10/2026",
     "Sale_time": "9:00 AM",
     "CaseNo": "",
@@ -139,7 +156,7 @@
     "PropCity": "",
     "PropZip": "",
     "County": "St. Charles County",
-    "OpeningBid": "0.00",
+    "OpeningBid": "95611.30",
     "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -251,7 +268,7 @@
     "PropCity": "",
     "PropZip": "",
     "County": "St. Louis County",
-    "OpeningBid": "NA*",
+    "OpeningBid": "127750.00",
     "vendor": "ServiceLink - Hudson & Marshall(Genesis)",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""

@@ -511,5 +511,53 @@
     "vendor": "Ascribe",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "MS Firm",
+    "Sale_date": "1/8/2027",
+    "Sale_time": "9:00 AM",
+    "CaseNo": "",
+    "case_number": "",
+    "FileNo": "228028.010827.457870 FC",
+    "PropAddress": "",
+    "PropCity": "",
+    "PropZip": "",
+    "County": "St. Louis County",
+    "OpeningBid": "NA*",
+    "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "MS Firm",
+    "Sale_date": "1/8/2027",
+    "Sale_time": "9:00 AM",
+    "CaseNo": "",
+    "case_number": "",
+    "FileNo": "236984.010827.475797 FC",
+    "PropAddress": "",
+    "PropCity": "",
+    "PropZip": "",
+    "County": "St. Louis County",
+    "OpeningBid": "NA*",
+    "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "MS Firm",
+    "Sale_date": "1/8/2027",
+    "Sale_time": "9:30 AM",
+    "CaseNo": "25-CI-400987",
+    "case_number": "25-CI-400987",
+    "FileNo": "229675.462056 KYFC",
+    "PropAddress": "",
+    "PropCity": "",
+    "PropZip": "",
+    "County": "Jefferson County",
+    "OpeningBid": "NA*",
+    "vendor": "Auction.com",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
   }
 ]

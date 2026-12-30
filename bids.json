@@ -107,7 +107,7 @@
     "PropCity": "",
     "PropZip": "",
     "County": "Jackson County",
-    "OpeningBid": "275654.48",
+    "OpeningBid": "276412.20",
     "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -203,7 +203,7 @@
     "PropCity": "",
     "PropZip": "",
     "County": "St. Charles County",
-    "OpeningBid": "0.00",
+    "OpeningBid": "86445.34",
     "vendor": "",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
@@ -621,6 +621,22 @@
     "County": "St. Louis County",
     "OpeningBid": "0.00",
     "vendor": "",
+    "status- DROP DOWN": "",
+    "Foreclosure Status": ""
+  },
+  {
+    "Trustee": "MS Firm",
+    "Sale_date": "1/13/2027",
+    "Sale_time": "12:00 PM",
+    "CaseNo": "22SL-CC02755",
+    "case_number": "22SL-CC02755",
+    "FileNo": "207552.422532 JFC",
+    "PropAddress": "",
+    "PropCity": "",
+    "PropZip": "",
+    "County": "St. Louis County",
+    "OpeningBid": "NA*",
+    "vendor": "Auction.com",
     "status- DROP DOWN": "",
     "Foreclosure Status": ""
   },
